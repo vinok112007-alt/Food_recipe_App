@@ -1,0 +1,393 @@
+/** {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  min-height: 100vh;
+}
+
+.home {
+  padding: 30px;
+}
+
+.home h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+input {
+  display: block;
+  width: 60%;
+  margin: 0 auto 30px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.recipe-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.recipe-card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.recipe-card h2 {
+  margin-top: 10px;
+}
+
+.recipe-card p {
+  margin: 10px 0;
+}
+
+.recipe-card button {
+  background: #ff5e62;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  transition: 0.2s;
+}*/
+/* RESET */
+/* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* MAIN BACKGROUND ANIMATION */
+/*.app {
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #ff9966, #ff5e62, #ffcc70, #ff6a88);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  position: relative;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* FLOATING FOOD EMOJIS */
+/*.food-bg span {
+  position: absolute;
+  font-size: 30px;
+  opacity: 0.2;
+  animation: float 12s linear infinite;
+}
+
+.food-bg span:nth-child(1) { left: 10%; }
+.food-bg span:nth-child(2) { left: 25%; }
+.food-bg span:nth-child(3) { left: 40%; }
+.food-bg span:nth-child(4) { left: 60%; }
+.food-bg span:nth-child(5) { left: 75%; }
+.food-bg span:nth-child(6) { left: 90%; }
+
+@keyframes float {
+  0% {
+    transform: translateY(100vh) rotate(0deg);
+  }
+  100% {
+    transform: translateY(-10vh) rotate(360deg);
+  }
+}*/
+
+/* HOME UI */
+/*.home {
+  padding: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.home h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}*/
+
+/* SEARCH INPUT */
+/*input {
+  display: block;
+  width: min(500px, 90%);
+  margin: 0 auto 30px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}*/
+
+/* GRID */
+/*.recipe-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}*/
+
+/* CARD */
+/*.recipe-card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.recipe-card:hover {
+  transform: translateY(-8px);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.recipe-card h2 {
+  margin-top: 10px;
+}
+
+.recipe-card p {
+  margin: 10px 0;
+}
+
+.recipe-card button {
+  background: #ff5e62;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.recipe-card button:hover {
+  background: #e6454f;
+}*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
+.home {
+  padding: 30px;
+}
+
+.home h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+input {
+  display: block;
+  width: min(500px, 90%);
+  margin: 0 auto 30px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+/* GRID */
+.recipe-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.recipe-card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE */
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* FLOAT ANIMATION */
+.float-img {
+  animation: floatUp 0.8s ease forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.1) translateY(-20px);
+  }
+
+  100% {
+    transform: scale(1.3) translateY(-60px);
+    opacity: 0;
+  }
+}
+
+/* BUTTON */
+.recipe-card button {
+  background: #ff5e62;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.recipe-card button:hover {
+  background: #e6454f;
+}
+
+.recipe-card button:active {
+  transform: scale(0.95);
+}
+.home.dark .recipe-card {
+  background: #1e1e1e;
+  color: white;
+  border: 1px solid #444;
+}
+
+/* Dark Mode Input */
+.home.dark input,
+.home.dark select {
+  background: #333;
+  color: white;
+  border: 1px solid #666;
+}
+
+/* Dark Mode Buttons */
+.home.dark button {
+ /* background: #444;
+  color: white;*/
+  
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.home.dark button:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
+
+.home.dark {
+  /*background: black !important;
+  color: white !important;
+  min-height: 100vh !important;*/
+  
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #111827 40%,
+    #000000 100%
+  ) !important;
+  color: white;
+  transition: all 0.5s ease;
+}
+
+
+.home.dark .recipe-card {
+  /*background: #222 !important;
+  color: white !important;*/
+
+  background: rgba(30, 41, 59, 0.9);
+  color: white;
+  border: 1px solid #334155;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.home.dark .recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
+}
+.home.dark input,
+.home.dark select {
+  background: rgba(30, 41, 59, 0.8);
+  color: white;
+  border: 1px solid #3b82f6;
+}
+.home,
+.recipe-card,
+button,
+input,
+select {
+  transition: all 0.4s ease-in-out;
+}
+.category-buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  justify-content:center;
+  margin:20px 0;
+}
+
+.category-buttons button{
+  padding:10px 18px;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.category-buttons button:hover{
+  transform:translateY(-3px);
+}
